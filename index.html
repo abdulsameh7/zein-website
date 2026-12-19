@@ -31,14 +31,14 @@ header .pill{min-height:44px;padding-inline:20px}
 /* intro */
 #intro{position:fixed;inset:0;z-index:60;background:var(--bg);display:grid;place-items:center;cursor:pointer}#intro.gone{display:none}
 #intro .lk{width:min(84vw,680px);color:var(--ink);transform-origin:0 0;will-change:transform}#intro .lk svg{width:100%;height:auto;display:block;overflow:visible}
-#intro .bg{position:absolute;inset:0;background:var(--bg)}#intro .lk{position:relative}
+#intro .bg{position:absolute;inset:0;background:var(--bg)}#intro .lk{position:relative}#intro .tg{position:absolute;left:0;right:0;top:calc(50% + min(16vw,128px));text-align:center;font-size:clamp(15px,2.2vw,24px);letter-spacing:.02em;color:var(--ink);margin:0;padding-inline:20px}#intro .tg span{display:inline-block}
 #intro .lk path,#intro .lk circle,#intro .lk rect,#intro .lk g.w{transform-box:fill-box;transform-origin:center}
 html.lock,html.lock body{overflow:hidden}.hide-lg header .lg{visibility:hidden}
 /* hero */
 #top{padding:calc(var(--hd) + clamp(28px,6vh,64px)) var(--g) 0;min-height:100svh;display:flex;flex-direction:column}
 #top .t{display:grid;grid-template-columns:1.15fr .85fr;gap:24px 64px;align-items:end;max-width:1200px;width:100%;margin-inline:auto}
 #top h1{font-size:clamp(40px,6.4vw,92px);font-weight:500;letter-spacing:-.01em;line-height:1.08}#top h1 span{display:block;overflow:hidden;padding-bottom:.06em}#top h1 span i{display:block;font-style:normal}
-#top h1 .gd{color:var(--ember)}
+#top h1 .gd{color:var(--ember);font-weight:inherit}#top .hx{margin-bottom:18px;color:var(--ink)}.ld #top .hx{animation:fade 1s both;animation-delay:var(--dl,0s)}
 #top .t p{font-size:clamp(16px,1.25vw,18px);color:var(--mu);max-width:30em;padding-bottom:10px}
 #stage{position:relative;margin:clamp(28px,5vh,52px) auto 0;width:100%;max-width:1200px;aspect-ratio:16/8;max-height:64svh;border-radius:32px;overflow:hidden;background:#1d2a3e;isolation:isolate}
 #stage figure{position:absolute;inset:0;margin:0;clip-path:inset(0 0 0 100%);transition:clip-path 1.2s cubic-bezier(.7,0,.2,1)}[dir=ltr] #stage figure{clip-path:inset(0 100% 0 0)}
@@ -51,6 +51,8 @@ html.lock,html.lock body{overflow:hidden}.hide-lg header .lg{visibility:hidden}
 #tabs button.on{color:var(--ink)}#tabs button.on::after{animation:bar var(--d,6s) linear forwards}#tabs.st button.on::after{animation:none;scale:1}@keyframes bar{to{scale:1}}
 #tabs b{display:block;font-weight:500;font-size:16px}#tabs span{font-size:13px}
 /* manifesto */
+#what{padding-block:clamp(40px,6vw,80px) clamp(90px,12vw,160px)}#what h2{font-size:clamp(32px,4.4vw,62px);font-weight:500;letter-spacing:-.02em;line-height:1.15;margin:14px 0 clamp(40px,6vw,70px);max-width:16em}#what ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}#what li{background:#2E12260a;border-radius:26px;padding:28px;display:flex;flex-direction:column;gap:12px;transition:background .4s,translate .5s var(--e)}#what li:hover{background:#2E122612;translate:0 -4px}#what .wn{color:var(--ember);font-size:14px;font-weight:500}#what h3{font-size:21px;font-weight:500;margin-top:24px}#what p{color:var(--mu);font-size:15px;line-height:1.75}
+@media(max-width:980px){#what ul{grid-template-columns:1fr 1fr}}@media(max-width:560px){#what ul{grid-template-columns:1fr}#what h3{margin-top:8px}}
 #about{padding-block:clamp(90px,15vw,200px) clamp(70px,10vw,130px)}
 #say{font-size:clamp(26px,3.6vw,52px);line-height:1.45;font-weight:400;max-width:22em;letter-spacing:-.01em}#say .wd{opacity:.14;transition:opacity .5s}#say .wd.lit{opacity:1}#say em{font-style:normal;color:var(--ember);white-space:nowrap;unicode-bidi:isolate;direction:ltr}
 #nums{display:grid;grid-template-columns:repeat(4,1fr);margin-top:clamp(60px,9vw,120px);border-top:1px solid var(--ln)}
@@ -96,7 +98,7 @@ html.lock,html.lock body{overflow:hidden}.hide-lg header .lg{visibility:hidden}
 #cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .cc{border-radius:28px;padding:28px;background:#F7F2EA0d;box-shadow:inset 0 0 0 1px #F7F2EA1a;display:flex;flex-direction:column;gap:18px;min-height:250px;transition:background .4s}.cc:hover{background:#F7F2EA14}
 .cc .top{display:flex;justify-content:space-between;align-items:center}.cc .dot{width:12px;height:12px;border-radius:50%;background:var(--c)}
-.cc h3{font-size:26px;letter-spacing:-.02em}.cc .ph{font-size:clamp(22px,2vw,28px);font-weight:300;letter-spacing:.02em;margin-top:auto}.cc .ph.mu{color:#F7F2EA80;font-size:16px;font-weight:400}
+.cc h3{font-size:26px;letter-spacing:-.02em}#one{display:flex;flex-direction:column;gap:18px;margin-bottom:clamp(40px,6vw,70px)}#one .big2{font-size:clamp(40px,7vw,104px);font-weight:300;letter-spacing:.01em;line-height:1;color:var(--bg)}#one .big2.mu{font-size:clamp(26px,3.4vw,44px);color:#F7F2EA80}#one .lb{color:#F7F2EA99;font-size:15px}#one .acts2{display:flex;gap:10px;flex-wrap:wrap}#one .pill{background:var(--bg);color:var(--ink)}#one .pill.o{background:none;color:var(--bg);box-shadow:inset 0 0 0 1px #F7F2EA55}.cc{min-height:0!important}.cc .ph{font-size:clamp(22px,2vw,28px);font-weight:300;letter-spacing:.02em;margin-top:auto}.cc .ph.mu{color:#F7F2EA80;font-size:16px;font-weight:400}
 .cc .pill{background:var(--bg);color:var(--ink);align-self:start}.cc .so a{box-shadow:inset 0 0 0 1px #F7F2EA40}.cc .so a:hover svg{color:var(--ink)}
 footer{margin-top:clamp(70px,9vw,120px);padding-top:28px;border-top:1px solid #F7F2EA1f;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 32px;font-size:13px;color:#F7F2EA99}footer .lg{width:110px;color:var(--bg)}footer .by{color:#F7F2EAcc}
 .big{margin:clamp(50px,7vw,90px) auto 0;width:min(70%,520px);color:#F7F2EA12}.big svg{width:100%;display:block}.big circle{opacity:.22}
@@ -125,7 +127,7 @@ footer{margin-top:clamp(70px,9vw,120px);padding-top:28px;border-top:1px solid #F
 @media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.up,.ch .rv{opacity:1;translate:0}.ch .md{clip-path:none}#say .wd{opacity:1}#stage figure:not(.on){clip-path:inset(0 0 0 100%)!important}}
 </style>
 </head><body>
-<div id="intro" aria-hidden="true"><div class="bg"></div><div class="lk"></div></div>
+<div id="intro" aria-hidden="true"><div class="bg"></div><div class="lk"></div><p class="tg"></p></div>
 <header id="hd"></header><main id="app"></main>
 <template id="lg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1077.016301369863 300" role="img" aria-label="Zein زين"><g transform="translate(0 92) scale(1.1)"><g fill="currentColor"><path transform="translate(0 0)" d="M0 0H100V25.935L39.585 92.7H100V120H0V94.065L60.415 27.3H0Z"/><path transform="translate(130 0)" d="M0 0H82V25.116000000000003H0ZM0 47.442H82V72.558H0ZM0 94.884H82V120H0Z"/><path transform="translate(242 0)" d="M0 0H27.3V120H0Z"/><path transform="translate(299.3 0)" d="M0 0H25.935L76.065 76.44V0H102V120H76.065L25.935 43.56V120H0Z"/></g></g><rect x="500.03" y="62" width="8" height="206" fill="currentColor"/><g transform="translate(560.03 0)"><g transform="scale(0.821917808219178)"><g transform="translate(-40 -80)"><g fill="currentColor"><path d="M595 222L667 196V290A150 155 0 0 1 517 445V352A78 70 0 0 0 595 282Z"/><path d="M408 222L480 196V300A50 50 0 0 1 430 350H322A145 145 0 0 1 40 300V222L112 196V280A78 56 0 0 0 268 280V222L340 196V268H396A12 12 0 0 0 408 256Z"/></g><circle cx="631" cy="118" r="38" fill="#FFB81C"/><circle cx="190" cy="226" r="38" fill="#FFB81C"/><circle cx="376" cy="408" r="36" fill="#FFB81C"/><circle cx="458" cy="408" r="36" fill="#FFB81C"/></g></g></g></svg></template>
 <script>
@@ -134,15 +136,15 @@ const BRANDS=[
  {id:'flame',name:'Flame Wrap',c:'#E4572E',cb:'#1C1517',cf:'#F7EEE4',ca:'#F08A5D',shop:'shop-flame',food:'h-shawarma',z:2.3,
   kind:['شاورما ومشاوي','Shawarma and grills'],tag:['ملفوفة على النار','Wrapped in fire'],
   bio:['شاورما فراخ ولحمة بتتسوى على السيخ وبتتلف قدامك، ومعاها فتة ووجبات عربي ومشاوي. كل ساندوتش بيطلع من على النار لإيدك على طول.','Chicken and beef shawarma, roasted on the spit and wrapped in front of you, alongside fatta, Arabic meals and grills. Every wrap goes straight from the fire to your hand.'],
-  tel:'01039211506',social:{instagram:'',facebook:'',tiktok:''}},
+  social:{instagram:'',facebook:'',tiktok:''}},
  {id:'pie',name:'Pie Hub',c:'#C8402F',cb:'#F1E3D3',cf:'#2B1712',ca:'#B23A28',shop:'shop-pie1',food:'h-pizza',video:'pie.mp4',
   kind:['بيتزا وفطير','Pizza and pies'],tag:['من الفرن على طول','Straight from the oven'],
   bio:['بيتزا بعجينة بتتفرد كل يوم، وفطير مشلتت وحلو بيخرج من الفرن سخن. ركن دافي للعيلة وللسهرة على البحر وفي الجامعة.','Pizza on dough stretched fresh every day, and flaky feteer, sweet and savoury, out of the oven and still hot. A warm spot for families and late evenings, by the sea and on campus.'],
-  tel:'01503616026',social:{instagram:'',facebook:'',tiktok:''}},
+  social:{instagram:'',facebook:'',tiktok:''}},
  {id:'ice',name:'Ice Cream Hub',c:'#F2A7B5',cb:'#2E1226',cf:'#F7EEF0',ca:'#FFB81C',shop:'shop-ice1',food:'h-icecream',z:2.9,
-  kind:['آيس كريم وحلويات','Ice cream and desserts'],tag:['لحظة حلوة في أي وقت','A sweet moment, any time'],
-  bio:['سكوبات وستيكات وكونز، ووافل وكريب وسموزي. نكهات وألوان لكل الأعمار، على البحر في السخنة وجوه نوادي وادي دجلة.','Scoops, sticks and cones, waffles, crêpes and smoothies. Flavours and colours for every age, by the sea in Sokhna and inside the Wadi Degla clubs.'],
-  tel:'',social:{instagram:'',facebook:'',tiktok:''}}];
+  kind:['آيس كريم ومشروبات وحلويات','Ice cream, drinks and desserts'],tag:['لحظة حلوة في أي وقت','A sweet moment, any time'],
+  bio:['مش آيس كريم وبس: سكوبات وكونز، وسموزي، ومشروبات سخنة وساقعة، ووافل وكريب وحلويات. نكهات وألوان لكل الأعمار، على البحر في السخنة وجوه نوادي وادي دجلة.','More than ice cream: scoops and cones, smoothies, hot and cold drinks, waffles, crêpes and desserts. Flavours for every age, by the sea in Sokhna and inside the Wadi Degla clubs.'],
+  social:{instagram:'',facebook:'',tiktok:''}}];
 const CITIES={sokhna:['العين السخنة','Ain Sokhna'],galala:['الجلالة','Galala'],cairo:['التجمع، القاهرة الجديدة','New Cairo'],minya:['المنيا','Minya']};
 const PLACES=[
  {n:['بورتو السخنة','Porto Sokhna'],city:'sokhna',b:['flame','pie'],q:'Porto Sokhna'},
@@ -152,7 +154,8 @@ const PLACES=[
  {n:['نادي وادي دجلة، النخيل','Wadi Degla Club, El Nakheel'],city:'cairo',a:['التجمع الأول','First Settlement'],b:['ice'],q:'نادي وادي دجلة النخيل التجمع الأول'},
  {n:['نادي وادي دجلة، اللوتس','Wadi Degla Club, El Lotus'],city:'cairo',a:['التجمع الخامس','Fifth Settlement'],b:['ice'],q:'نادي وادي دجلة اللوتس التجمع الخامس'},
  {n:['نادي وادي دجلة المنيا','Wadi Degla Club Minya'],city:'minya',b:['ice'],q:'نادي وادي دجلة المنيا'}];
-const COMPANY={social:{instagram:'',facebook:'',tiktok:''},years:6};
+/* One contact number for the whole company, shown once at the end (the client asked for no per-branch numbers) */
+const COMPANY={tel:'01503616026',social:{instagram:'',facebook:'',tiktok:''},years:6};
 
 /* ===== Helpers ===== */
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -169,32 +172,35 @@ const map=q=>`https://www.google.com/maps/search/?api=1&query=${encodeURICompone
 
 /* ===== Render ===== */
 function render(){
- document.documentElement.lang=en?'en':'ar';document.documentElement.dir=en?'ltr':'rtl';document.title=L('زين | Zein','Zein | زين');
- const nav=[['about',L('عن زين','About')],['brands',L('مطاعمنا','Our restaurants')],['visit',L('الفروع','Branches')],['contact',L('تواصل','Contact')]];
+ document.documentElement.lang=en?'en':'ar';document.documentElement.dir=en?'ltr':'rtl';document.title=L('زين لإدارة المطاعم والكافيهات','Zein Restaurant & Café Management');
+ const nav=[['about',L('عن زين','About')],['what',L('بنعمل إيه','What we do')],['brands',L('مطاعمنا','Our restaurants')],['visit',L('الفروع','Branches')],['contact',L('تواصل','Contact')]];
  $('#hd').innerHTML=`<a class="lg" href="#top" aria-label="${L('زين، أول الصفحة','Zein, top of page')}">${logo()}</a><nav aria-label="${L('أقسام الصفحة','Page sections')}">${nav.map(([h,t])=>`<a href="#${h}" data-nav="${h}">${t}</a>`).join('')}</nav><span class="sp"></span><button class="ic" id="lang" lang="${en?'ar':'en'}">${en?'عربي':'EN'}</button><a class="pill" href="#contact">${L('كلّمنا','Get in touch')}</a>`;
  const total=PLACES.reduce((a,p)=>a+p.b.length,0);
- const say=L(`زين بيت لتلات مطاعم. <em>Flame Wrap</em> للشاورما، و<em>Pie Hub</em> للبيتزا والفطير، و<em>Ice Cream Hub</em> للآيس كريم. من ${N(COMPANY.years)} سنين وإحنا بنعمل أكل بنحبه، بنفس الاهتمام، في السخنة والجلالة والتجمع والمنيا.`,`Zein is home to three restaurants. <em>Flame Wrap</em> for shawarma, <em>Pie Hub</em> for pizza and pies, and <em>Ice Cream Hub</em> for ice cream. For ${COMPANY.years} years we have made food we love, with the same care, in Sokhna, Galala, New Cairo and Minya.`);
+ const say=L(`زين شركة مصرية لإدارة المطاعم والكافيهات، وبيت لتلات براندات: <em>Flame Wrap</em> للشاورما، و<em>Pie Hub</em> للبيتزا والفطير، و<em>Ice Cream Hub</em> للآيس كريم والمشروبات. من ${N(COMPANY.years)} سنين وإحنا بنعمل أكل بنحبه، بنفس الاهتمام، في السخنة والجلالة والتجمع والمنيا.`,`Zein is an Egyptian restaurant and café management company, home to three brands: <em>Flame Wrap</em> for shawarma, <em>Pie Hub</em> for pizza and pies, and <em>Ice Cream Hub</em> for ice cream and drinks. For ${COMPANY.years} years we have made food we love, with the same care, in Sokhna, Galala, New Cairo and Minya.`);
  $('#app').innerHTML=`
-<section id="top"><div class="t"><h1>${[L('تلات مطاعم.','Three kitchens.'),L('اسم واحد','One name,'),`<span class="gd">${L('زين.','Zein.')}</span>`].map((t,n)=>`<span><i style="--n:${n}">${t}</i></span>`).join('')}</h1><div><p>${L('شاورما على النار، وبيتزا وفطير من الفرن، وآيس كريم لكل الأعمار. تلات حكايات بيجمعهم نفس الاهتمام بالأكل وبالناس.','Shawarma off the fire, pizza and pies from the oven, and ice cream for every age. Three stories joined by the same care for food and for people.')}</p></div></div>
+<section id="top"><div class="t"><div><span class="ey hx">${L('Zein Restaurant &amp; Café Management','زين لإدارة المطاعم والكافيهات')}</span><h1>${[L('شركة <b class="gd">زين</b>','<b class="gd">Zein</b>'),L('لإدارة المطاعم','Restaurant &amp; Café'),L('والكافيهات.','Management.')].map((t,n)=>`<span><i style="--n:${n}">${t}</i></span>`).join('')}</h1></div><div><p>${L('بنطلّق ونشغّل مطاعم وأكشاك أكل في القرى السياحية والجامعات والنوادي. تلات براندات، وفريق واحد مسؤول عن كل حاجة من المطبخ لحد الزبون.','We launch and run restaurants and food kiosks in resorts, universities and clubs. Three brands, and one team responsible for everything from the kitchen to the guest.')}</p></div></div>
 <div id="stage" role="region" aria-roledescription="${L('عرض صور','slideshow')}" aria-label="${L('مطاعم زين','Zein restaurants')}">${BRANDS.map((b,i)=>`<figure data-s="${i}" class="${i?'':'on'}">${im(b.shop,`${b.name}, ${LL(b.kind)}`,i?'loading="lazy"':'fetchpriority="high"')}<figcaption><b lang="en">${b.name}</b><span>${LL(b.kind)} · ${brCities(b.id).map(c=>LL(CITIES[c]).split('،')[0]).join(L(' و',' and '))}</span></figcaption></figure>`).join('')}</div>
 <div id="tabs">${BRANDS.map((b,i)=>`<button data-go="${i}" class="${i?'':'on'}" aria-label="${b.name}"><b lang="en">${b.name}</b><span>${LL(b.kind)}</span></button>`).join('')}</div></section>
 
 <section id="about" class="w"><div class="in"><span class="ey up">${L('عن زين','About Zein')}</span><p id="say" style="margin-top:26px">${say}</p>
 <div id="nums">${[[BRANDS.length,L('مطاعم','restaurants')],[total,L('فروع','branches')],[Object.keys(CITIES).length,L('مدن','cities')],[COMPANY.years,L('سنين خبرة','years')]].map(([n,t])=>`<div class="up"><b data-c="${n}">${N(n)}</b><span>${t}</span></div>`).join('')}</div></div></section>
 
+<section id="what" class="w"><div class="in"><span class="ey up">${L('بنعمل إيه','What we do')}</span><h2 class="up">${L('إحنا شريك التشغيل للمكان بتاعك.','Your food and beverage operating partner.')}</h2><ul><li class="up"><span class="wn">${N('01')}</span><h3>${L('تشغيل كامل للفرع','Full operation')}</h3><p>${L('من المطبخ والعمالة والتدريب لحد الخامات والجودة وخدمة الزبون، إحنا اللي بنشغّل الفرع كله.','From kitchen, staff and training to supplies, quality and service, we run the whole outlet.')}</p></li><li class="up"><span class="wn">${N('02')}</span><h3>${L('براندات جاهزة','Ready-made brands')}</h3><p>${L('تلات براندات مجرّبة في السوق: شاورما، وبيتزا وفطير، وآيس كريم ومشروبات. بنختار الأنسب للمكان وجمهوره.','Three proven brands: shawarma, pizza and pies, ice cream and drinks. We pick the right fit for each venue and its crowd.')}</p></li><li class="up"><span class="wn">${N('03')}</span><h3>${L('تصميم الكشك والمحل','Kiosk and shop design')}</h3><p>${L('بنصمم ونجهّز الوحدة بهوية البراند، من الكشك الصغير لحد المحل الكامل.','We design and fit out each unit in the brand identity, from a small kiosk to a full shop.')}</p></li><li class="up"><span class="wn">${N('04')}</span><h3>${L('شغل في أماكن مختلفة','Proven in every setting')}</h3><p>${L('قرى سياحية على البحر، وجامعات، ونوادي رياضية. بنعرف نشتغل في الموسم وطول السنة.','Beach resorts, universities and sports clubs. We know how to work the season and the whole year.')}</p></li></ul></div></section>
+
 <section id="brands" aria-label="${L('مطاعمنا','Our restaurants')}">${BRANDS.map((b,i)=>{const ps=brPlaces(b.id);return`<article class="ch" id="${b.id}" style="--cb:${b.cb};--cf:${b.cf};--ca:${b.ca};z-index:${i+1}"><div class="in">
 <div><span class="num rv">${N(String(i+1).padStart(2,'0'))} / ${N('03')}</span><h2 class="rv" lang="en">${b.name}</h2><p class="kd rv">${LL(b.kind)} · ${LL(b.tag)}</p><p class="bio rv">${LL(b.bio)}</p>
 <div class="meta rv"><div><span>${L('الفروع','Branches')}</span><b>${N(ps.length)} · ${ps.map(p=>LL(p.n)).join(L('، ',', '))}</b></div></div>
-<div class="acts rv">${b.tel?`<a class="pill" href="tel:${b.tel}">${ic('ph')}<bdi dir="ltr">${telFmt(b.tel)}</bdi></a>`:''}<a class="pill o" href="#visit" data-city="${brCities(b.id)[0]}">${L('الفروع على الخريطة','Branches on the map')}</a>${soc(b.social)}</div></div>
+<div class="acts rv"><a class="pill o" href="#visit" data-city="${brCities(b.id)[0]}">${L('الفروع على الخريطة','Branches on the map')}</a>${soc(b.social)}</div></div>
 <div class="md"><div class="shop">${im(b.shop,`${L('محل','Storefront of')} ${b.name}`)}</div><div class="fd">${b.video?`<video src="img/${b.video}" poster="img/pie.webp" muted loop playsinline preload="none" aria-label="${L('تحضير الفطير في Pie Hub','Making a pie at Pie Hub')}"></video>`:im(b.food,'','loading="lazy" style="scale:'+b.z+'"')}</div></div>
 </div></article>`}).join('')}</section>
 
 <section id="visit" class="w"><div class="in"><div class="hd2"><div><span class="ey up">${L('الفروع','Branches')}</span><h2 class="up">${L('هتلاقينا فين؟','Where to find us')}</h2></div>
 <div id="cities" role="group" aria-label="${L('اختار المدينة','Choose a city')}"><button class="on" data-c="">${L('الكل','All')}</button>${Object.entries(CITIES).map(([k,v])=>`<button data-c="${k}">${LL(v).split('،')[0]}</button>`).join('')}</div></div>
-<ul id="list">${PLACES.map(p=>`<li data-city="${p.city}" class="up"><div><h3>${LL(p.n)}</h3></div><div class="ct">${p.a?LL(p.a)+L('، ',', '):''}${LL(CITIES[p.city]).split('،').pop().trim()}</div><div class="chips">${p.b.map(id=>`<span class="chip" lang="en" style="--c:${byId(id).c}">${byId(id).name}</span>`).join('')}</div><div class="ac"><a class="pill o" href="${map(p.q)}" target="_blank" rel="noopener">${ic('pin')}${L('الخريطة','Map')}</a>${p.b.map(id=>byId(id).tel).filter(Boolean).slice(0,1).map(t=>`<a class="pill o" href="tel:${t}" aria-label="${L('اتصل','Call')} ${t}">${ic('ph')}${L('اتصل','Call')}</a>`).join('')}</div></li>`).join('')}</ul></div></section>
+<ul id="list">${PLACES.map(p=>`<li data-city="${p.city}" class="up"><div><h3>${LL(p.n)}</h3></div><div class="ct">${p.a?LL(p.a)+L('، ',', '):''}${LL(CITIES[p.city]).split('،').pop().trim()}</div><div class="chips">${p.b.map(id=>`<span class="chip" lang="en" style="--c:${byId(id).c}">${byId(id).name}</span>`).join('')}</div><div class="ac"><a class="pill o" href="${map(p.q)}" target="_blank" rel="noopener">${ic('pin')}${L('الخريطة','Map')}</a></div></li>`).join('')}</ul></div></section>
 
 <section id="contact" class="w"><div class="in"><span class="ey up">${L('تواصل','Contact')}</span><h2 class="up">${L('يسعدنا نسمع منك.','We would love to hear from you.')}</h2>
-<div id="cards">${BRANDS.map(b=>`<div class="cc up"><div class="top"><span class="dot" style="--c:${b.c}"></span><span style="font-size:13px;opacity:.6">${LL(b.kind)}</span></div><h3 lang="en">${b.name}</h3>${b.tel?`<a class="ph" href="tel:${b.tel}"><bdi dir="ltr">${telFmt(b.tel)}</bdi></a>`:`<p class="ph mu">${L('رقم التليفون قريبًا','Phone number coming soon')}</p>`}<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">${b.tel?`<a class="pill" href="tel:${b.tel}">${ic('ph')}${L('اتصل','Call')}</a>`:'<span></span>'}${soc(b.social)}</div></div>`).join('')}</div>
+<div id="one" class="up">${COMPANY.tel?`<a class="big2" href="tel:${COMPANY.tel}"><bdi dir="ltr">${telFmt(COMPANY.tel)}</bdi></a><div class="acts2"><a class="pill" href="tel:${COMPANY.tel}">${ic('ph')}${L('اتصل بينا','Call us')}</a><a class="pill o" href="https://wa.me/2${COMPANY.tel}" target="_blank" rel="noopener">${L('واتساب','WhatsApp')}</a></div>`:`<p class="big2 mu">${L('رقم التواصل قريبًا','Contact number coming soon')}</p>`}<span class="lb">${L('رقم واحد للتواصل مع زين وكل البراندات','One number for Zein and all its brands')}</span></div>
+<div id="cards">${BRANDS.map(b=>`<div class="cc up"><div class="top"><span class="dot" style="--c:${b.c}"></span><span style="font-size:13px;opacity:.6">${LL(b.kind)}</span></div><h3 lang="en">${b.name}</h3>${soc(b.social)}</div>`).join('')}</div>
 <footer><a class="lg" href="#top" aria-label="${L('أول الصفحة','Top of page')}">${logo()}</a><span>${L(`© ${N(2026)} زين. كل الحقوق محفوظة.`,'© 2026 Zein. All rights reserved.')}</span><span class="by">${L('تصميم وتطوير: عبد الرحمن سامح','Designed and built by Abdulrahman Sameh')}</span>${soc(COMPANY.social)}</footer>
 <div class="big" aria-hidden="true"><svg viewBox="20 60 680 410"><g fill="currentColor"><path d="M595 222L667 196V290A150 155 0 0 1 517 445V352A78 70 0 0 0 595 282Z"/><path d="M408 222L480 196V300A50 50 0 0 1 430 350H322A145 145 0 0 1 40 300V222L112 196V280A78 56 0 0 0 268 280V222L340 196V268H396A12 12 0 0 0 408 256Z"/></g><g fill="#FFB81C"><circle cx="631" cy="118" r="38"/><circle cx="190" cy="226" r="38"/><circle cx="376" cy="408" r="36"/><circle cx="458" cy="408" r="36"/></g></svg></div></div></section>`;
  bind();
@@ -205,7 +211,7 @@ const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;let tm,cur=0,i
 function show(i,user){const fs=$$('#stage figure'),ts=$$('#tabs button');if(!fs.length)return;fs.forEach((f,k)=>{f.classList.toggle('was',k==cur&&k!=i);f.classList.toggle('on',k==i)});ts.forEach((t,k)=>{t.classList.toggle('on',k==i);t.setAttribute('aria-current',k==i?'true':'false')});cur=i;clearTimeout(tm);if(user)$('#tabs').classList.add('st');if(!calm&&!user)tm=setTimeout(()=>show((cur+1)%fs.length),6000);setTimeout(()=>fs.forEach((f,k)=>k!=cur&&f.classList.remove('was')),1300)}
 function words(){const p=$('#say');const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType==3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(w=>{if(!w)return;if(/^\s+$/.test(w))f.append(w);else{const s=document.createElement('span');s.className='wd';s.textContent=w;f.append(s)}});c.replaceWith(f)}else if(c.nodeType==1&&c.tagName=='EM'){c.className='wd'}})};walk(p)}
 function onScroll(){$('#hd').classList.toggle('on',scrollY>20);const p=$('#say');if(p){const r=p.getBoundingClientRect(),h=innerHeight,t=Math.min(1,Math.max(0,(h*.85-r.top)/(r.height+h*.35)));const ws=$$('#say .wd');const k=Math.round(t*ws.length);ws.forEach((w,i)=>w.classList.toggle('lit',calm||i<k))}
- let at='';['about','brands','visit','contact'].forEach(id=>{const e=document.getElementById(id);if(e&&e.getBoundingClientRect().top<innerHeight*.4)at=id});$$('[data-nav]').forEach(a=>a.classList.toggle('cur',a.dataset.nav==at))}
+ let at='';['about','what','brands','visit','contact'].forEach(id=>{const e=document.getElementById(id);if(e&&e.getBoundingClientRect().top<innerHeight*.4)at=id});$$('[data-nav]').forEach(a=>a.classList.toggle('cur',a.dataset.nav==at))}
 function count(el){const n=+el.dataset.c;if(calm||n<2){return}let s=null;const f=t=>{s??=t;const k=Math.min(1,(t-s)/1100),v=Math.round(n*(1-Math.pow(1-k,3)));el.textContent=N(v);if(k<1)requestAnimationFrame(f)};el.textContent=N(0);requestAnimationFrame(f)}
 function filt(c){$$('#cities button').forEach(b=>{b.classList.toggle('on',b.dataset.c==(c||''));b.setAttribute('aria-pressed',b.dataset.c==(c||''))});$$('#list li').forEach(li=>li.hidden=!!c&&li.dataset.city!=c)}
 function bind(){
@@ -254,10 +260,12 @@ function playIntro(){
  // 4 dock into the header logo
  let done=false;
  const dock=()=>{if(done)return;done=true;A.forEach(a=>a.finish());const h=$('#hd .lg').getBoundingClientRect(),r=lk.getBoundingClientRect(),k=h.width/r.width;
-  startPage('.25s');
+  startPage('.25s');tg.animate([{opacity:1},{opacity:0}],{duration:300,fill:'forwards'});
   lk.animate([{transform:'none'},{transform:`translate(${h.left-r.left}px,${h.top-r.top}px) scale(${k})`}],{duration:950,easing:E,fill:'forwards'});
   intro.querySelector('.bg').animate([{opacity:1},{opacity:0}],{duration:700,delay:250,easing:'ease',fill:'forwards'}).onfinish=()=>{root.classList.remove('lock','hide-lg');intro.classList.add('gone')}};
- const t=setTimeout(dock,2750);intro.addEventListener('click',()=>{clearTimeout(t);dock()},{once:true});addEventListener('keydown',()=>{clearTimeout(t);dock()},{once:true});
+ const tg=intro.querySelector('.tg');tg.innerHTML=(en?'Restaurant &amp; Café Management':'لإدارة المطاعم والكافيهات').split(' ').map(w=>`<span>${w}</span>`).join(' ');
+ [...tg.children].forEach((w,i)=>go(w,[{opacity:0,transform:'translateY(14px)',filter:'blur(6px)'},{opacity:1,transform:'none',filter:'blur(0)'}],{duration:700,delay:2250+i*110,easing:E}));
+ const t=setTimeout(dock,3700);intro.addEventListener('click',()=>{clearTimeout(t);dock()},{once:true});addEventListener('keydown',()=>{clearTimeout(t);dock()},{once:true});
 }
 </script>
 </body></html>
