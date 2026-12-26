@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <title>زين | Zein</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="زين: بيت لتلات مطاعم، Flame Wrap وPie Hub وIce Cream Hub، في العين السخنة والجلالة والتجمع والمنيا.">
+<meta name="description" content="زين لإدارة المطاعم والكافيهات: Flame Wrap وPie Hub وIce Cream Hub وFudge، في العين السخنة والجلالة والتجمع والمنيا والساحل.">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#F7F2EA">
 <link rel="icon" href="data:,">
@@ -46,7 +46,7 @@ html.lock,html.lock body{overflow:hidden}.hide-lg header .lg{visibility:hidden}
 #stage img{width:100%;height:100%;object-fit:cover;scale:1.08;transition:scale 7s linear}#stage figure.on img{scale:1}
 #stage figcaption{position:absolute;inset:auto 0 0;padding:80px clamp(20px,3vw,40px) clamp(18px,2.4vw,30px);background:linear-gradient(transparent,#0e0a1499);color:#fff;display:flex;justify-content:space-between;align-items:end;gap:16px;z-index:3}
 #stage figcaption b{font-weight:500;font-size:clamp(20px,2.2vw,30px);letter-spacing:-.01em}#stage figcaption span{font-size:14px;opacity:.85}
-#tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2.5vw,32px);max-width:1200px;width:100%;margin:18px auto clamp(40px,7vh,72px)}
+#tabs{display:grid;align-items:start;grid-template-columns:repeat(4,1fr);gap:clamp(12px,2.5vw,32px);max-width:1200px;width:100%;margin:18px auto clamp(40px,7vh,72px)}
 #tabs button{text-align:start;padding-top:14px;position:relative;color:var(--mu);transition:color .3s;min-height:48px}#tabs button::before,#tabs button::after{content:"";position:absolute;inset:0 0 auto;height:2px;background:var(--ln)}#tabs button::after{background:var(--ink);scale:0 1;transform-origin:var(--o,right)}[dir=ltr] #tabs button{--o:left}
 #tabs button.on{color:var(--ink)}#tabs button.on::after{animation:bar var(--d,6s) linear forwards}#tabs.st button.on::after{animation:none;scale:1}@keyframes bar{to{scale:1}}
 #tabs b{display:block;font-weight:500;font-size:16px}#tabs span{font-size:13px}
@@ -95,7 +95,7 @@ html.lock,html.lock body{overflow:hidden}.hide-lg header .lg{visibility:hidden}
 /* contact */
 #contact{background:var(--ink);color:var(--bg);padding-block:clamp(80px,11vw,150px) 40px;border-radius:40px 40px 0 0;position:relative;z-index:3;margin-top:-40px}
 #contact .ey{color:#F7F2EA99}#contact h2{font-size:clamp(38px,5.6vw,84px);letter-spacing:-.025em;margin:14px 0 clamp(40px,6vw,72px)}
-#cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+#cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .cc{border-radius:28px;padding:28px;background:#F7F2EA0d;box-shadow:inset 0 0 0 1px #F7F2EA1a;display:flex;flex-direction:column;gap:18px;min-height:250px;transition:background .4s}.cc:hover{background:#F7F2EA14}
 .cc .top{display:flex;justify-content:space-between;align-items:center}.cc .dot{width:12px;height:12px;border-radius:50%;background:var(--c)}
 .cc h3{font-size:26px;letter-spacing:-.02em}#one{display:flex;flex-direction:column;gap:18px;margin-bottom:clamp(40px,6vw,70px)}#one .big2{font-size:clamp(40px,7vw,104px);font-weight:300;letter-spacing:.01em;line-height:1;color:var(--bg)}#one .big2.mu{font-size:clamp(26px,3.4vw,44px);color:#F7F2EA80}#one .lb{color:#F7F2EA99;font-size:15px}#one .acts2{display:flex;gap:10px;flex-wrap:wrap}#one .pill{background:var(--bg);color:var(--ink)}#one .pill.o{background:none;color:var(--bg);box-shadow:inset 0 0 0 1px #F7F2EA55}.cc{min-height:0!important}.cc .ph{font-size:clamp(22px,2vw,28px);font-weight:300;letter-spacing:.02em;margin-top:auto}.cc .ph.mu{color:#F7F2EA80;font-size:16px;font-weight:400}
@@ -109,6 +109,7 @@ footer{margin-top:clamp(70px,9vw,120px);padding-top:28px;border-top:1px solid #F
 @keyframes fade{from{opacity:0;translate:0 18px}}@keyframes grow{from{clip-path:inset(30% 20% 0 20% round 32px);opacity:.3}to{clip-path:inset(0 round 32px)}}
 @supports (animation-timeline:view()){@media(prefers-reduced-motion:no-preference){#stage img{animation:par linear both;animation-timeline:view();animation-range:exit 0% exit 100%}@keyframes par{to{translate:0 14%}}}}
 @media(max-width:980px){
+ #cards{grid-template-columns:1fr 1fr!important}
  header nav{display:none}header .sp{margin-inline-start:auto}
  #top .t{grid-template-columns:1fr}#stage{aspect-ratio:4/3;max-height:none;border-radius:26px}
  #nums{grid-template-columns:repeat(2,1fr);row-gap:30px}#nums div:nth-child(3){border:0;padding-inline-start:0}
@@ -118,6 +119,7 @@ footer{margin-top:clamp(70px,9vw,120px);padding-top:28px;border-top:1px solid #F
  #cards{grid-template-columns:1fr}
 }
 @media(max-width:560px){
+ #cards{grid-template-columns:1fr!important}#tabs{gap:10px}
  :root{--hd:64px}header .lg{width:96px}header .pill{display:none}
  #top{padding-top:calc(var(--hd) + 26px)}#top h1{font-size:clamp(38px,11vw,52px)}#stage{aspect-ratio:4/5}#stage figcaption{flex-direction:column;align-items:start;gap:2px}
  #tabs b{font-size:14px}#tabs span{display:none}
@@ -141,11 +143,15 @@ const BRANDS=[
   kind:['بيتزا وفطير','Pizza and pies'],tag:['من الفرن على طول','Straight from the oven'],
   bio:['بيتزا بعجينة بتتفرد كل يوم، وفطير مشلتت وحلو بيخرج من الفرن سخن. ركن دافي للعيلة وللسهرة على البحر وفي الجامعة.','Pizza on dough stretched fresh every day, and flaky feteer, sweet and savoury, out of the oven and still hot. A warm spot for families and late evenings, by the sea and on campus.'],
   social:{instagram:'',facebook:'',tiktok:''}},
- {id:'ice',name:'Ice Cream Hub',c:'#F2A7B5',cb:'#2E1226',cf:'#F7EEF0',ca:'#FFB81C',shop:'shop-ice1',food:'h-icecream',z:2.9,
+ {id:'ice',name:'Ice Cream Hub',c:'#F2A7B5',cb:'#2E1226',cf:'#F7EEF0',ca:'#FFB81C',shop:'shop-ice4',pos:'50% 18%',food:'h-icecream',z:2.9,
   kind:['آيس كريم ومشروبات وحلويات','Ice cream, drinks and desserts'],tag:['لحظة حلوة في أي وقت','A sweet moment, any time'],
   bio:['مش آيس كريم وبس: سكوبات وكونز، وسموزي، ومشروبات سخنة وساقعة، ووافل وكريب وحلويات. نكهات وألوان لكل الأعمار، على البحر في السخنة وجوه نوادي وادي دجلة.','More than ice cream: scoops and cones, smoothies, hot and cold drinks, waffles, crêpes and desserts. Flavours for every age, by the sea in Sokhna and inside the Wadi Degla clubs.'],
+  social:{instagram:'',facebook:'',tiktok:''}},
+ {id:'fudge',name:'Fudge',c:'#C79A5B',cb:'#17120F',cf:'#F8EFE3',ca:'#F2C784',shop:'shop-fudge',pos:'50% 96%',food:'h-fudge',z:1.5,
+  kind:['بيتزا وساندوتشات ومشروبات وحلويات','Pizza, sandwiches, drinks and desserts'],tag:['كل اللي نفسك فيه في مكان واحد','Everything you crave in one spot'],
+  bio:['بار أكل ومشروبات مفتوح على الخضرة في الساحل: بيتزا، وساندوتشات، ومشروبات، وحلويات. مكان واحد يجمع اللي جعان واللي عايز حاجة ساقعة واللي نفسه في الحلو.','An open-air food and drinks bar on the lawn in the North Coast: pizza, sandwiches, beverages and dessert. One stop for the hungry, the thirsty and anyone after something sweet.'],
   social:{instagram:'',facebook:'',tiktok:''}}];
-const CITIES={sokhna:['العين السخنة','Ain Sokhna'],galala:['الجلالة','Galala'],cairo:['التجمع، القاهرة الجديدة','New Cairo'],minya:['المنيا','Minya']};
+const CITIES={sokhna:['العين السخنة','Ain Sokhna'],galala:['الجلالة','Galala'],cairo:['التجمع، القاهرة الجديدة','New Cairo'],minya:['المنيا','Minya'],sahel:['الساحل الشمالي','North Coast']};
 const PLACES=[
  {n:['بورتو السخنة','Porto Sokhna'],city:'sokhna',b:['flame','pie'],q:'Porto Sokhna'},
  {n:['بورتو ساوث بيتش','Porto South Beach'],city:'sokhna',b:['pie'],q:'Porto South Beach Ain Sokhna'},
@@ -153,7 +159,9 @@ const PLACES=[
  {n:['جامعة الجلالة','Galala University'],city:'galala',b:['pie'],q:'Galala University'},
  {n:['نادي وادي دجلة، النخيل','Wadi Degla Club, El Nakheel'],city:'cairo',a:['التجمع الأول','First Settlement'],b:['ice'],q:'نادي وادي دجلة النخيل التجمع الأول'},
  {n:['نادي وادي دجلة، اللوتس','Wadi Degla Club, El Lotus'],city:'cairo',a:['التجمع الخامس','Fifth Settlement'],b:['ice'],q:'نادي وادي دجلة اللوتس التجمع الخامس'},
- {n:['نادي وادي دجلة المنيا','Wadi Degla Club Minya'],city:'minya',b:['ice'],q:'نادي وادي دجلة المنيا'}];
+ {n:['نادي وادي دجلة المنيا','Wadi Degla Club Minya'],city:'minya',b:['ice'],q:'نادي وادي دجلة المنيا'},
+ /* TODO: exact resort name + map query from the client */
+ {n:['فرع الساحل','North Coast branch'],city:'sahel',b:['fudge']}];
 /* One contact number for the whole company, shown once at the end (the client asked for no per-branch numbers) */
 const COMPANY={tel:'01503616026',social:{instagram:'',facebook:'',tiktok:''},years:6};
 
@@ -176,27 +184,27 @@ function render(){
  const nav=[['about',L('عن زين','About')],['what',L('بنعمل إيه','What we do')],['brands',L('مطاعمنا','Our restaurants')],['visit',L('الفروع','Branches')],['contact',L('تواصل','Contact')]];
  $('#hd').innerHTML=`<a class="lg" href="#top" aria-label="${L('زين، أول الصفحة','Zein, top of page')}">${logo()}</a><nav aria-label="${L('أقسام الصفحة','Page sections')}">${nav.map(([h,t])=>`<a href="#${h}" data-nav="${h}">${t}</a>`).join('')}</nav><span class="sp"></span><button class="ic" id="lang" lang="${en?'ar':'en'}">${en?'عربي':'EN'}</button><a class="pill" href="#contact">${L('كلّمنا','Get in touch')}</a>`;
  const total=PLACES.reduce((a,p)=>a+p.b.length,0);
- const say=L(`زين شركة مصرية لإدارة المطاعم والكافيهات، وبيت لتلات براندات: <em>Flame Wrap</em> للشاورما، و<em>Pie Hub</em> للبيتزا والفطير، و<em>Ice Cream Hub</em> للآيس كريم والمشروبات. من ${N(COMPANY.years)} سنين وإحنا بنعمل أكل بنحبه، بنفس الاهتمام، في السخنة والجلالة والتجمع والمنيا.`,`Zein is an Egyptian restaurant and café management company, home to three brands: <em>Flame Wrap</em> for shawarma, <em>Pie Hub</em> for pizza and pies, and <em>Ice Cream Hub</em> for ice cream and drinks. For ${COMPANY.years} years we have made food we love, with the same care, in Sokhna, Galala, New Cairo and Minya.`);
+ const say=L(`زين شركة مصرية لإدارة المطاعم والكافيهات، وبيت لأربع براندات: <em>Flame Wrap</em> للشاورما، و<em>Pie Hub</em> للبيتزا والفطير، و<em>Ice Cream Hub</em> للآيس كريم والمشروبات، و<em>Fudge</em> للأكل السريع والحلويات. من ${N(COMPANY.years)} سنين وإحنا بنعمل أكل بنحبه، بنفس الاهتمام، في السخنة والجلالة والتجمع والمنيا والساحل.`,`Zein is an Egyptian restaurant and café management company, home to four brands: <em>Flame Wrap</em> for shawarma, <em>Pie Hub</em> for pizza and pies, <em>Ice Cream Hub</em> for ice cream and drinks, and <em>Fudge</em> for quick bites and desserts. For ${COMPANY.years} years we have made food we love, with the same care, in Sokhna, Galala, New Cairo, Minya and the North Coast.`);
  $('#app').innerHTML=`
-<section id="top"><div class="t"><div><span class="ey hx">${L('Zein Restaurant &amp; Café Management','زين لإدارة المطاعم والكافيهات')}</span><h1>${[L('شركة <b class="gd">زين</b>','<b class="gd">Zein</b>'),L('لإدارة المطاعم','Restaurant &amp; Café'),L('والكافيهات.','Management.')].map((t,n)=>`<span><i style="--n:${n}">${t}</i></span>`).join('')}</h1></div><div><p>${L('بنفتح ونشغّل مطاعم وكافيهات في القرى السياحية والجامعات والنوادي. تلات براندات، وفريق واحد مسؤول عن كل حاجة من المطبخ لحد الزبون.','We launch and run restaurants and cafés in resorts, universities and clubs. Three brands, and one team responsible for everything from the kitchen to the guest.')}</p></div></div>
-<div id="stage" role="region" aria-roledescription="${L('عرض صور','slideshow')}" aria-label="${L('مطاعم زين','Zein restaurants')}">${BRANDS.map((b,i)=>`<figure data-s="${i}" class="${i?'':'on'}">${im(b.shop,`${b.name}, ${LL(b.kind)}`,i?'loading="lazy"':'fetchpriority="high"')}<figcaption><b lang="en">${b.name}</b><span>${LL(b.kind)} · ${brCities(b.id).map(c=>LL(CITIES[c]).split('،')[0]).join(L(' و',' and '))}</span></figcaption></figure>`).join('')}</div>
+<section id="top"><div class="t"><div><span class="ey hx">${L('Zein Restaurant &amp; Café Management','زين لإدارة المطاعم والكافيهات')}</span><h1>${[L('شركة <b class="gd">زين</b>','<b class="gd">Zein</b>'),L('لإدارة المطاعم','Restaurant &amp; Café'),L('والكافيهات.','Management.')].map((t,n)=>`<span><i style="--n:${n}">${t}</i></span>`).join('')}</h1></div><div><p>${L('بنفتح ونشغّل مطاعم وكافيهات في القرى السياحية والجامعات والنوادي. أربع براندات، وفريق واحد مسؤول عن كل حاجة من المطبخ لحد الزبون.','We launch and run restaurants and cafés in resorts, universities and clubs. Four brands, and one team responsible for everything from the kitchen to the guest.')}</p></div></div>
+<div id="stage" role="region" aria-roledescription="${L('عرض صور','slideshow')}" aria-label="${L('مطاعم زين','Zein restaurants')}">${BRANDS.map((b,i)=>`<figure data-s="${i}" class="${i?'':'on'}">${im(b.shop,`${b.name}, ${LL(b.kind)}`,(i?'loading="lazy"':'fetchpriority="high"')+(b.pos?` style="object-position:${b.pos}"`:''))}<figcaption><b lang="en">${b.name}</b><span>${LL(b.kind)} · ${brCities(b.id).map(c=>LL(CITIES[c]).split('،')[0]).join(L(' و',' and '))}</span></figcaption></figure>`).join('')}</div>
 <div id="tabs">${BRANDS.map((b,i)=>`<button data-go="${i}" class="${i?'':'on'}" aria-label="${b.name}"><b lang="en">${b.name}</b><span>${LL(b.kind)}</span></button>`).join('')}</div></section>
 
 <section id="about" class="w"><div class="in"><span class="ey up">${L('عن زين','About Zein')}</span><p id="say" style="margin-top:26px">${say}</p>
 <div id="nums">${[[BRANDS.length,L('مطاعم','restaurants')],[total,L('فروع','branches')],[Object.keys(CITIES).length,L('مدن','cities')],[COMPANY.years,L('سنين خبرة','years')]].map(([n,t])=>`<div class="up"><b data-c="${n}">${N(n)}</b><span>${t}</span></div>`).join('')}</div></div></section>
 
-<section id="what" class="w"><div class="in"><span class="ey up">${L('بنعمل إيه','What we do')}</span><h2 class="up">${L('إحنا شريك التشغيل للمكان بتاعك.','Your food and beverage operating partner.')}</h2><ul><li class="up"><span class="wn">${N('01')}</span><h3>${L('تشغيل كامل للفرع','Full operation')}</h3><p>${L('من المطبخ والعمالة والتدريب لحد الخامات والجودة وخدمة الزبون، إحنا اللي بنشغّل الفرع كله.','From kitchen, staff and training to supplies, quality and service, we run the whole outlet.')}</p></li><li class="up"><span class="wn">${N('02')}</span><h3>${L('براندات جاهزة','Ready-made brands')}</h3><p>${L('تلات براندات مجرّبة في السوق: شاورما، وبيتزا وفطير، وآيس كريم ومشروبات. بنختار الأنسب للمكان وجمهوره.','Three proven brands: shawarma, pizza and pies, ice cream and drinks. We pick the right fit for each venue and its crowd.')}</p></li><li class="up"><span class="wn">${N('03')}</span><h3>${L('تصميم المطاعم والكافيهات','Restaurant and café design')}</h3><p>${L('بنصمم ونجهّز كل مطعم أو كافيه أو بارتيشن بهوية البراند، من أول فكرة لحد يوم الافتتاح.','We design and fit out every restaurant, café or booth in the brand identity, from the first idea to opening day.')}</p></li><li class="up"><span class="wn">${N('04')}</span><h3>${L('شغل في أماكن مختلفة','Proven in every setting')}</h3><p>${L('قرى سياحية على البحر، وجامعات، ونوادي رياضية. بنعرف نشتغل في الموسم وطول السنة.','Beach resorts, universities and sports clubs. We know how to work the season and the whole year.')}</p></li></ul></div></section>
+<section id="what" class="w"><div class="in"><span class="ey up">${L('بنعمل إيه','What we do')}</span><h2 class="up">${L('إحنا شريك التشغيل للمكان بتاعك.','Your food and beverage operating partner.')}</h2><ul><li class="up"><span class="wn">${N('01')}</span><h3>${L('تشغيل كامل للفرع','Full operation')}</h3><p>${L('من المطبخ والعمالة والتدريب لحد الخامات والجودة وخدمة الزبون، إحنا اللي بنشغّل الفرع كله.','From kitchen, staff and training to supplies, quality and service, we run the whole outlet.')}</p></li><li class="up"><span class="wn">${N('02')}</span><h3>${L('براندات جاهزة','Ready-made brands')}</h3><p>${L('أربع براندات مجرّبة في السوق: شاورما، وبيتزا وفطير، وآيس كريم ومشروبات، وساندوتشات وحلويات. بنختار الأنسب للمكان وجمهوره.','Four proven brands: shawarma, pizza and pies, ice cream and drinks, sandwiches and desserts. We pick the right fit for each venue and its crowd.')}</p></li><li class="up"><span class="wn">${N('03')}</span><h3>${L('تصميم المطاعم والكافيهات','Restaurant and café design')}</h3><p>${L('بنصمم ونجهّز كل مطعم أو كافيه أو بارتيشن بهوية البراند، من أول فكرة لحد يوم الافتتاح.','We design and fit out every restaurant, café or booth in the brand identity, from the first idea to opening day.')}</p></li><li class="up"><span class="wn">${N('04')}</span><h3>${L('شغل في أماكن مختلفة','Proven in every setting')}</h3><p>${L('قرى سياحية على البحر، وجامعات، ونوادي رياضية. بنعرف نشتغل في الموسم وطول السنة.','Beach resorts, universities and sports clubs. We know how to work the season and the whole year.')}</p></li></ul></div></section>
 
 <section id="brands" aria-label="${L('مطاعمنا','Our restaurants')}">${BRANDS.map((b,i)=>{const ps=brPlaces(b.id);return`<article class="ch" id="${b.id}" style="--cb:${b.cb};--cf:${b.cf};--ca:${b.ca};z-index:${i+1}"><div class="in">
-<div><span class="num rv">${N(String(i+1).padStart(2,'0'))} / ${N('03')}</span><h2 class="rv" lang="en">${b.name}</h2><p class="kd rv">${LL(b.kind)} · ${LL(b.tag)}</p><p class="bio rv">${LL(b.bio)}</p>
+<div><span class="num rv">${N(String(i+1).padStart(2,'0'))} / ${N(String(BRANDS.length).padStart(2,'0'))}</span><h2 class="rv" lang="en">${b.name}</h2><p class="kd rv">${LL(b.kind)} · ${LL(b.tag)}</p><p class="bio rv">${LL(b.bio)}</p>
 <div class="meta rv"><div><span>${L('الفروع','Branches')}</span><b>${N(ps.length)} · ${ps.map(p=>LL(p.n)).join(L('، ',', '))}</b></div></div>
-<div class="acts rv"><a class="pill o" href="#visit" data-city="${brCities(b.id)[0]}">${L('الفروع على الخريطة','Branches on the map')}</a>${soc(b.social)}</div></div>
+<div class="acts rv"><a class="pill o" href="#visit" data-city="${brCities(b.id)[0]}">${ps.some(p=>p.q)?L('الفروع على الخريطة','Branches on the map'):L('مكان الفرع','See the branch')}</a>${soc(b.social)}</div></div>
 <div class="md"><div class="shop">${im(b.shop,`${L('محل','Storefront of')} ${b.name}`)}</div><div class="fd">${b.video?`<video src="img/${b.video}" poster="img/pie.webp" muted loop playsinline preload="none" aria-label="${L('تحضير الفطير في Pie Hub','Making a pie at Pie Hub')}"></video>`:im(b.food,'','loading="lazy" style="scale:'+b.z+'"')}</div></div>
 </div></article>`}).join('')}</section>
 
 <section id="visit" class="w"><div class="in"><div class="hd2"><div><span class="ey up">${L('الفروع','Branches')}</span><h2 class="up">${L('هتلاقينا فين؟','Where to find us')}</h2></div>
 <div id="cities" role="group" aria-label="${L('اختار المدينة','Choose a city')}"><button class="on" data-c="">${L('الكل','All')}</button>${Object.entries(CITIES).map(([k,v])=>`<button data-c="${k}">${LL(v).split('،')[0]}</button>`).join('')}</div></div>
-<ul id="list">${PLACES.map(p=>`<li data-city="${p.city}" class="up"><div><h3>${LL(p.n)}</h3></div><div class="ct">${p.a?LL(p.a)+L('، ',', '):''}${LL(CITIES[p.city]).split('،').pop().trim()}</div><div class="chips">${p.b.map(id=>`<span class="chip" lang="en" style="--c:${byId(id).c}">${byId(id).name}</span>`).join('')}</div><div class="ac"><a class="pill o" href="${map(p.q)}" target="_blank" rel="noopener">${ic('pin')}${L('الخريطة','Map')}</a></div></li>`).join('')}</ul></div></section>
+<ul id="list">${PLACES.map(p=>`<li data-city="${p.city}" class="up"><div><h3>${LL(p.n)}</h3></div><div class="ct">${p.a?LL(p.a)+L('، ',', '):''}${LL(CITIES[p.city]).split('،').pop().trim()}</div><div class="chips">${p.b.map(id=>`<span class="chip" lang="en" style="--c:${byId(id).c}">${byId(id).name}</span>`).join('')}</div><div class="ac">${p.q?`<a class="pill o" href="${map(p.q)}" target="_blank" rel="noopener">${ic('pin')}${L('الخريطة','Map')}</a>`:''}</div></li>`).join('')}</ul></div></section>
 
 <section id="contact" class="w"><div class="in"><span class="ey up">${L('تواصل','Contact')}</span><h2 class="up">${L('يسعدنا نسمع منك.','We would love to hear from you.')}</h2>
 <div id="one" class="up">${COMPANY.tel?`<a class="big2" href="tel:${COMPANY.tel}"><bdi dir="ltr">${telFmt(COMPANY.tel)}</bdi></a><div class="acts2"><a class="pill" href="tel:${COMPANY.tel}">${ic('ph')}${L('اتصل بينا','Call us')}</a><a class="pill o" href="https://wa.me/2${COMPANY.tel}" target="_blank" rel="noopener">${L('واتساب','WhatsApp')}</a></div>`:`<p class="big2 mu">${L('رقم التواصل قريبًا','Contact number coming soon')}</p>`}<span class="lb">${L('رقم واحد للتواصل مع زين وكل البراندات','One number for Zein and all its brands')}</span></div>
